@@ -1,107 +1,92 @@
-💫 About Me:
-👋 Hi, I’m Jitendra Singh Patel
+# 👋 Hi, I'm Jitendra Singh Patel
 
-🚀 Full-Stack Developer | 11+ Years Experience
-💻 Node.js • Next.js • React • MySQL • AI Solutions
-🌍 Serving clients in USA & Canada
-🛠️ Building scalable web apps, AI systems & SaaS products
+🚀 **Full-Stack Developer | 11+ Years of Experience**  
+💻 **Node.js • Next.js • React • MySQL • AI Solutions**  
+🌍 Serving clients in **USA & Canada**  
+🛠️ Building scalable web applications, AI systems, and SaaS products
 
-🧠 About Me
+---
 
-🔹 11+ years of professional experience in Frontend & Backend Development
+## 💫 About Me
 
-🔹 Strong expertise in Next.js, Node.js, React
+I am a seasoned Full-Stack Developer with over 11 years of hands-on experience in designing, developing, and deploying high-quality web applications. I specialize in modern JavaScript frameworks, backend APIs, database-driven systems, and AI-powered solutions.
 
-🔹 Experienced in AI-based systems (Chatbots, Talking Avatars, Face Detection)
+---
 
-🔹 Backend API design, authentication, wallets & payments
+## 🧠 Professional Summary
 
-🔹 Linux server deployment & production support
+- 🔹 11+ years of professional experience in **frontend and backend development**
+- 🔹 Strong expertise in **Next.js, Node.js, and React**
+- 🔹 Experience building **AI-based systems** (chatbots, talking avatars, face detection)
+- 🔹 Skilled in **backend API design**, authentication, wallets, and payment systems
+- 🔹 Hands-on experience with **Linux server deployment** and production support
+- 🔹 Strong background in **project architecture** and technical leadership
 
-🔹 Project architecture & technical leadership
+---
 
-🧰 Tech Stack
+## 🧰 Tech Stack
 
-Frontend
+### Frontend
+- React.js
+- Next.js
+- HTML5, CSS3
+- Tailwind CSS, Bootstrap
 
-React.js
+### Backend
+- Node.js
+- Express.js
+- PHP (APIs & legacy systems)
 
-Next.js
+### Database
+- MySQL
+- MongoDB (basic)
 
-HTML, CSS, Tailwind, Bootstrap
+### AI & Media
+- OpenAI (GPT, Whisper, TTS)
+- ElevenLabs
+- Face-api.js
+- D-ID API
+- Three.js (3D Avatars)
 
-Backend
+### DevOps & Tools
+- Linux (Ubuntu / CentOS)
+- Nginx, Apache
+- PM2, Systemd
+- Git & GitHub
 
-Node.js, Express
+---
 
-PHP (APIs & legacy systems)
+## 🧩 What I Build
 
-Database
+- 🤖 AI Chatbots & Talking Avatars
+- 👤 Face Recognition & Attendance Systems
+- 🚕 Taxi & Ride Booking Platforms
+- 🛒 E-commerce Systems (wallets, rewards, coupons)
+- 📋 Project Management Tools (Asana/Trello-style)
+- 📧 Email & SMTP Monitoring Dashboards
+- 🧑‍💼 Admin Panels & Role-Based Systems
 
-MySQL
+---
 
-MongoDB (basic)
+## 🏆 Strengths
 
-AI & Media
+- Clean, scalable, and maintainable code
+- Business-focused development approach
+- Reliable and timely project delivery
+- Long-term client support
+- End-to-end development ownership
 
-OpenAI (GPT, Whisper, TTS)
+---
 
-ElevenLabs
+## 📫 Contact Me
 
-Face-api.js
+- 💼 Open for **Freelance & Long-Term Projects**
+- 🌎 Working with clients from **USA & Canada**
+- 📧 Email: **jitupatel7687@gmail.com**
+- 🔗 GitHub: https://github.com/jitupatel76877
 
-D-ID API
+---
 
-Three.js (3D Avatars)
+## ⚡ Fun Fact
 
-DevOps
-
-Linux (Ubuntu / CentOS)
-
-Nginx, Apache
-
-PM2, Systemd
-
-Git & GitHub
-
-🧩 What I Build
-
-🤖 AI Chatbots & Talking Avatars
-
-👤 Face Recognition & Attendance Systems
-
-🚕 Taxi & Ride Booking Platforms
-
-🛒 E-commerce Systems (Wallets, Rewards, Coupons)
-
-📋 Project Management Tools
-
-📧 Email & SMTP Monitoring Dashboards
-
-🧑‍💼 Admin Panels & Role-Based Systems
-
-🏆 Strengths
-
-Clean, scalable & maintainable code
-
-Business-focused solutions
-
-Reliable project delivery
-
-Long-term client support
-
-End-to-end development ownership
-
-📫 Contact Me
-
-💼 Open for Freelance & Long-Term Projects
-
-🌎 Clients from USA & Canada
-
-📧 Email: your-email@example.com
-
-🔗 LinkedIn: your-linkedin-profile
-
-⚡ Fun Fact
-
-I enjoy turning complex ideas into real, working software 🚀
+I enjoy turning **complex ideas into real, working software** 🚀
