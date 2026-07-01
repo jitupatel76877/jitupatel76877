@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Jitendra Singh Patel
 
-🚀 **Full-Stack Developer | 11+ Years of Experience**  
+🚀 **Full-Stack Developer | 13+ Years of Experience**  
 💻 **Node.js • Next.js • React • MySQL • AI Solutions**  
 🌍 Serving clients in **USA & Canada**  
 🛠️ Building scalable web applications, AI systems, and SaaS products
@@ -9,13 +9,13 @@
 
 ## 💫 About Me
 
-I am a seasoned Full-Stack Developer with over 11 years of hands-on experience in designing, developing, and deploying high-quality web applications. I specialize in modern JavaScript frameworks, backend APIs, database-driven systems, and AI-powered solutions.
+I am a seasoned Full-Stack Developer with over 13 years of hands-on experience in designing, developing, and deploying high-quality web applications. I specialize in modern JavaScript frameworks, backend APIs, database-driven systems, and AI-powered solutions.
 
 ---
 
 ## 🧠 Professional Summary
 
-- 🔹 11+ years of professional experience in **frontend and backend development**
+- 🔹 13+ years of professional experience in **frontend and backend development**
 - 🔹 Strong expertise in **Next.js, Node.js, and React**
 - 🔹 Experience building **AI-based systems** (chatbots, talking avatars, face detection)
 - 🔹 Skilled in **backend API design**, authentication, wallets, and payment systems
@@ -84,6 +84,7 @@ I am a seasoned Full-Stack Developer with over 11 years of hands-on experience i
 - 🌎 Working with clients from **USA & Canada**
 - 📧 Email: **jitupatel7687@gmail.com**
 - 🔗 GitHub: https://github.com/jitupatel76877
+- https://webseller.in
 
 ---
 
